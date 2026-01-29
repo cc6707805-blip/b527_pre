@@ -1,0 +1,235 @@
+﻿team_id,odds_team,sofifa_match,schedule_match,api_match,league
+1,Brentford,Brentford  ,Brentford,Brentford,Premier League
+2,Man United,Manchester United  ,Man United,Manchester United,Premier League
+3,Burnley,Burnley  ,Burnley,Burnley,Premier League
+4,Chelsea,Chelsea  ,Chelsea,Chelsea,Premier League
+5,Everton,Everton  ,Everton,Everton,Premier League
+6,Leicester,Leicester City  ,Leicester,Leicester,Premier League
+7,Watford,Watford  ,,,
+8,Norwich,Norwich City  ,,,
+9,Newcastle,Newcastle United  ,Newcastle,Newcastle,Premier League
+10,Tottenham,Tottenham Hotspur  ,Tottenham,Tottenham,Premier League
+11,Liverpool,Liverpool  ,Liverpool,Liverpool,Premier League
+12,Aston Villa,Aston Villa  ,Aston Villa,Aston Villa,Premier League
+13,Crystal Palace,Crystal Palace  ,Crystal Palace,Crystal Palace,Premier League
+14,Leeds,Leeds United  ,,,
+15,Man City,Manchester City  ,Man City,Manchester City,Premier League
+16,Brighton,Brighton & Hove Albion  ,Brighton,Brighton,Premier League
+17,Southampton,Southampton  ,Southampton,Southampton,Premier League
+18,Wolves,Wolverhampton Wanderers  ,Wolves,Wolves,Premier League
+19,Arsenal,Arsenal  ,Arsenal,Arsenal,Premier League
+20,West Ham,West Ham United  ,West Ham,West Ham,Premier League
+21,M'gladbach,Borussia Mönchengladbach  ,M'gladbach,Borussia Mönchengladbach,Bundesliga
+22,Augsburg,FC Augsburg  ,Augsburg,FC Augsburg,Bundesliga
+23,Bielefeld,DSC Arminia Bielefeld  ,,,
+24,Stuttgart,VfB Stuttgart  ,VfB Stuttgart,VfB Stuttgart,Bundesliga
+25,Union Berlin,FC Union Berlin  ,Union Berlin,Union Berlin,Bundesliga
+26,Wolfsburg,VfL Wolfsburg  ,Wolfsburg,VfL Wolfsburg,Bundesliga
+27,Dortmund,Borussia Dortmund  ,Dortmund,Borussia Dortmund,Bundesliga
+28,Mainz,FSV Mainz 05  ,Mainz,FSV Mainz 05,Bundesliga
+29,FC Koln,FC Köln  ,Köln,1.FC KÃ¶ln,Bundesliga
+30,RB Leipzig,RB Leipzig  ,RB Leipzig,RB Leipzig,Bundesliga
+31,Bochum,VfL Bochum 1848  ,Bochum,VfL Bochum,Bundesliga
+32,Ein Frankfurt,Eintracht Frankfurt  ,Frankfurt,Eintracht Frankfurt,Bundesliga
+33,Freiburg,SC Freiburg  ,Freiburg,SC Freiburg,Bundesliga
+34,Greuther Furth,SpVgg Greuther FÃ¼rth  ,,,
+35,Hertha,Hertha BSC  ,,,
+36,Leverkusen,Bayer 04 Leverkusen  ,Leverkusen,Bayer Leverkusen,Bundesliga
+37,Hoffenheim,TSG Hoffenheim  ,Hoffenheim,1899 Hoffenheim,Bundesliga
+38,Bayern Munich,FC Bayern München  ,Bayern München,Bayern Munich,Bundesliga
+39,Inter,Inter  ,Inter,Inter,Serie A
+40,Verona,Hellas Verona  ,Hellas Verona,Verona,Serie A
+41,Empoli,Empoli  ,Empoli,Empoli,Serie A
+42,Torino,Torino  ,Torino,Torino,Serie A
+43,Bologna,Bologna  ,Bologna,Bologna,Serie A
+44,Udinese,Udinese  ,Udinese,Udinese,Serie A
+45,Napoli,Napoli  ,SSC Napoli,Napoli,Serie A
+46,Roma,Roma  ,Roma,AS Roma,Serie A
+47,Cagliari,Cagliari  ,Cagliari,Cagliari,Serie A
+48,Sampdoria,Sampdoria  ,,,
+49,Atalanta,Atalanta  ,Atalanta,Atalanta,Serie A
+50,Lazio,Lazio  ,Lazio,Lazio,Serie A
+51,Fiorentina,Fiorentina  ,Fiorentina,Fiorentina,Serie A
+52,Juventus,Juventus  ,Juventus,Juventus,Serie A
+53,Genoa,Genoa  ,Genoa,Genoa,Serie A
+54,Sassuolo,Sassuolo  ,Sassuolo,Sassuolo,Serie A
+55,Milan,Milan  ,AC Milan,AC Milan,Serie A
+56,Salernitana,Salernitana  ,Salernitana,Salernitana,Serie A
+57,Spezia,Spezia  ,,,
+58,Venezia,Venezia  ,Venezia,Venezia,Serie A
+59,Valencia,Valencia  ,Valencia,Valencia,La Liga
+60,Cadiz,Cádiz  ,Cadiz,Cadiz,La Liga
+61,Mallorca,Mallorca  ,Mallorca,Mallorca,La Liga
+62,Alaves,Deportivo Alavés  ,Deportivo Alaves,Alaves,La Liga
+63,Osasuna,Osasuna  ,Osasuna,Osasuna,La Liga
+64,Celta,Celta de Vigo  ,Celta Vigo,Celta Vigo,La Liga
+65,Barcelona,FC Barcelona  ,Barcelona,Barcelona,La Liga
+66,Sevilla,Sevilla  ,Sevilla,Sevilla,La Liga
+67,Villarreal,Villarreal  ,Villarreal,Villarreal,La Liga
+68,Elche,Elche  ,,,
+69,Betis,Real Betis  ,Real Betis,Real Betis,La Liga
+70,Espanol,Espanyol  ,Espanyol,Espanyol,La Liga
+71,Granada,Granada  ,Granada,Granada CF,La Liga
+72,Ath Bilbao,Athletic Club  ,Athletic Club,Athletic Club,La Liga
+73,Sociedad,Real Sociedad  ,Real Sociedad,Real Sociedad,La Liga
+74,Ath Madrid,Atlético Madrid  ,Atletico Madrid,Atletico Madrid,La Liga
+75,Levante,Levante  ,,,
+76,Getafe,Getafe  ,Getafe,Getafe,La Liga
+77,Vallecano,Rayo Vallecano  ,Rayo Vallecano,Rayo Vallecano,La Liga
+78,Real Madrid,Real Madrid  ,Real Madrid,Real Madrid,La Liga
+79,Monaco,Monaco  ,Monaco,Monaco,Ligue 1
+80,Lyon,Olympique Lyonnais  ,Lyon,Lyon,Ligue 1
+81,Troyes,Troyes  ,,,
+82,Rennes,Rennes  ,Rennes,Rennes,Ligue 1
+83,Bordeaux,Bordeaux  ,,,
+84,Nice,Nice  ,Nice,Nice,Ligue 1
+85,St Etienne,Saint-Ã‰tienne  ,Saint-Etienne,Saint Etienne,Ligue 1
+86,Strasbourg,Strasbourg  ,Strasbourg,Strasbourg,Ligue 1
+87,Metz,Metz  ,Metz,Metz,Ligue 1
+88,Montpellier,Montpellier  ,Montpellier,Montpellier,Ligue 1
+89,Lorient,Lorient  ,Lorient,Lorient,Ligue 1
+90,Lille,LOSC Lille  ,Lille,Lille,Ligue 1
+91,Paris SG,Paris Saint Germain  ,PSG,Paris Saint Germain,Ligue 1
+92,Angers,Angers SCO  ,Angers,,
+93,Brest,Stade Brestois 29  ,Brest,Stade Brestois 29,Ligue 1
+94,Clermont,Clermont  ,Clermont Foot,Clermont Foot,Ligue 1
+95,Nantes,Nantes  ,Nantes,Nantes,Ligue 1
+96,Reims,Stade de Reims ,Reims,Reims,Ligue 1
+97,Lens,Lens  ,Lens,Lens,Ligue 1
+98,Marseille,Olympique de Marseille  ,Marseille,Marseille,Ligue 1
+99,Go Ahead Eagles,Go Ahead Eagles  ,Go Ahead Eagles,GO Ahead Eagles,Eredivisie
+100,Waalwijk,RKC Waalwijk  ,RKC Waalwijk,Waalwijk,Eredivisie
+101,Heracles,Heracles Almelo  ,Heracles,Heracles,Eredivisie
+102,For Sittard,Fortuna Sittard  ,Fortuna Sittard,Fortuna Sittard,Eredivisie
+103,Ajax,Ajax  ,Ajax,Ajax,Eredivisie
+104,Cambuur,SC Cambuur  ,,,
+105,Utrecht,FC Utrecht  ,FC Utrecht,Utrecht,Eredivisie
+106,Zwolle,PEC Zwolle  ,PEC Zwolle,PEC Zwolle,Eredivisie
+107,Willem II,Willem II  ,Willem II,Willem II,Eredivisie
+108,Nijmegen,NEC  ,NEC Nijmegen,NEC Nijmegen,Eredivisie
+109,Heerenveen,SC Heerenveen  ,SC Heerenveen,Heerenveen,Eredivisie
+110,PSV Eindhoven,PSV  ,PSV Eindhoven,PSV Eindhoven,Eredivisie
+111,Sparta Rotterdam,Sparta Rotterdam  ,Sparta Rotterdam,Sparta Rotterdam,Eredivisie
+112,Groningen,FC Groningen  ,FC Groningen,Groningen,Eredivisie
+113,Twente,FC Twente  ,FC Twente,Twente,Eredivisie
+114,Feyenoord,Feyenoord  ,Feyenoord,Feyenoord,Eredivisie
+115,Vitesse,Vitesse  ,Vitesse,Vitesse,Eredivisie
+116,AZ Alkmaar,AZ Alkmaar  ,AZ Alkmaar,AZ Alkmaar,Eredivisie
+117,Standard,Standard Liège  ,Standard Liege,Standard Liege,Jupiler Pro League
+118,Oud-Heverlee Leuven,OH Leuven  ,OH Leuven,OH Leuven,Jupiler Pro League
+119,Kortrijk,Kortrijk  ,Kortrijk,Kortrijk,Jupiler Pro League
+120,Oostende,KV Oostende  ,,,
+121,Mechelen,Mechelen  ,KV Mechelen,KV Mechelen,Jupiler Pro League
+122,Club Brugge,Club Brugge  ,Club Brugge,Club Brugge KV,Jupiler Pro League
+123,Anderlecht,Anderlecht  ,Anderlecht,Anderlecht,Jupiler Pro League
+124,St Truiden,Sint-Truiden  ,St.Truiden,St. Truiden,Jupiler Pro League
+125,Beerschot VA,Beerschot  ,Beerschot,Beerschot Wilrijk,Jupiler Pro League
+126,Genk,Genk  ,Genk,Genk,Jupiler Pro League
+127,Charleroi,Sporting Charleroi  ,Sporting Charleroi,Charleroi,Jupiler Pro League
+128,Cercle Brugge,Cercle Brugge  ,Cercle Brugge,Cercle Brugge,Jupiler Pro League
+129,Seraing,RFC Seraing  ,,,
+130,Eupen,AS Eupen  ,Eupen,AS Eupen,Jupiler Pro League
+131,St. Gilloise,Union Saint-Gilloise  ,Union St.Gilloise,Union St. Gilloise,Jupiler Pro League
+132,Waregem,Zulte-Waregem  ,,,
+133,Gent,Gent  ,Gent,Gent,Jupiler Pro League
+134,Antwerp,Antwerp  ,Royal Antwerp,Antwerp,Jupiler Pro League
+135,Sp Lisbon,Sporting CP  ,Sporting CP,Sporting CP,Primeira Liga
+136,Arouca,Arouca  ,Arouca,Arouca,Primeira Liga
+137,Moreirense,Moreirense  ,Moreirense,Moreirense,Primeira Liga
+138,Maritimo,MarÃ­timo  ,,,
+139,Guimaraes,Vitória SC  ,Vitoria de Guimaraes,Guimaraes,Primeira Liga
+140,Tondela,Tondela  ,,,
+141,Porto,Porto  ,FC Porto,FC Porto,Primeira Liga
+142,Pacos Ferreira,PaÃ§os de Ferreira  ,,,
+143,Gil Vicente,Gil Vicente  ,Gil Vicente,GIL Vicente,Primeira Liga
+144,Estoril,Estoril  ,Estoril,Estoril,Primeira Liga
+145,Vizela,Vizela  ,Vizela,Vizela,Primeira Liga
+146,Benfica,Benfica  ,Benfica,Benfica,Primeira Liga
+147,Sp Braga,Sporting Braga  ,Braga,SC Braga,Primeira Liga
+148,Portimonense,Portimonense  ,Portimonense,Portimonense,Primeira Liga
+149,Famalicao,Famalicão  ,Famalicao,Famalicao,Primeira Liga
+150,Santa Clara,Santa Clara  ,Santa Clara,,Primeira Liga
+151,Boavista,Boavista  ,Boavista,Boavista,Primeira Liga
+152,Belenenses,,,,
+153,Rangers,Rangers  ,Rangers,Rangers,Premiership
+154,Dundee,Dundee  ,Dundee FC,Dundee,Premiership
+155,Ross County,Ross County  ,Ross County,Ross County,Premiership
+156,Hearts,Hearts  ,Hearts,Heart Of Midlothian,Premiership
+157,Aberdeen,Aberdeen  ,Aberdeen,Aberdeen,Premiership
+158,Motherwell,Motherwell  ,Motherwell,Motherwell,Premiership
+159,Dundee United,,Dundee United,Dundee Utd,Premiership
+160,St Mirren,St. Mirren  ,St. Mirren,ST Mirren,Premiership
+161,Celtic,Celtic  ,Celtic,Celtic,Premiership
+162,Hibernian,Hibernian  ,Hibernian,Hibernian,Premiership
+163,Livingston,Livingston  ,Livingston,Livingston,Premiership
+164,St Johnstone,St. Johnstone  ,St. Johnstone,ST Johnstone,Premiership
+165,Fulham,Fulham  ,Fulham,Fulham,Premier League
+166,Bournemouth,AFC Bournemouth  ,Bournemouth,Bournemouth,Premier League
+167,Nott'm Forest,Nottingham Forest  ,Nottm Forest,Nottingham Forest,Premier League
+168,Werder Bremen,Werder Bremen  ,Werder Bremen,Werder Bremen,Bundesliga
+169,Schalke 04,Schalke 04  ,,,
+170,Lecce,Lecce  ,Lecce,Lecce,Serie A
+171,Monza,Monza  ,Monza,Monza,Serie A
+172,Cremonese,Cremonese  ,,,
+173,Valladolid,Real Valladolid  ,Real Valladolid,Valladolid,La Liga
+174,Almeria,Almería  ,Almeria,Almeria,La Liga
+175,Girona,Girona  ,Girona,Girona,La Liga
+176,Toulouse,Toulouse  ,Toulouse,Toulouse,Ligue 1
+177,Ajaccio,Ajaccio  ,,,
+178,Auxerre,Auxerre  ,Auxerre,Auxerre,Ligue 1
+179,Excelsior,Excelsior  ,Excelsior,,Eredivisie
+180,FC Emmen,FC Emmen  ,FC Emmen,,Eredivisie
+181,Volendam,FC Volendam  ,FC Volendam,FC Volendam,Eredivisie
+182,Westerlo,Westerlo  ,Westerlo,KVC Westerlo,Jupiler Pro League
+183,Rio Ave,Rio Ave  ,Rio Ave,Rio Ave,Primeira Liga
+184,Chaves,Chaves  ,Chaves,Chaves,Primeira Liga
+185,Casa Pia,Casa Pia  ,Casa Pia AC,Casa Pia,Primeira Liga
+186,Kilmarnock,Kilmarnock  ,Kilmarnock,Kilmarnock,Premiership
+187,Sheffield United,Sheffield United  ,Sheff Utd,Sheffield Utd,Premier League
+188,Luton,Luton Town  ,Luton,Luton,Premier League
+189,Darmstadt,Darmstadt 98  ,SV Darmstadt,SV Darmstadt 98,Bundesliga
+190,Heidenheim,Heidenheim  ,FC Heidenheim,1. FC Heidenheim,Bundesliga
+191,Frosinone,Frosinone  ,Frosinone,Frosinone,Serie A
+192,Las Palmas,Las Palmas  ,Las Palmas,Las Palmas,La Liga
+193,Le Havre,Le Havre  ,Le Havre,LE Havre,Ligue 1
+194,Almere City,Almere City  ,Almere City FC,Almere City FC,Eredivisie
+195,RWD Molenbeek,RWDM  ,RWD Molenbeek,RWDM,Jupiler Pro League
+196,Farense,Farense  ,Farense,Farense,Primeira Liga
+197,Estrela,Estrela Amadora  ,Estrela da Amadora,Estrela,Primeira Liga
+198,Galatasaray,Galatasaray  ,Galatasaray,Galatasaray,Süper Lig
+199,Fenerbahce,Fenerbahçe  ,Fenerbahçe,Fenerbahce,Süper Lig
+200,Besiktas,Beşiktaş  ,Beşiktaş,Besiktas,Süper Lig
+201,Trabzonspor,Trabzonspor  ,Trabzonspor,Trabzonspor,Süper Lig
+202,Buyuksehyr,İstanbul Başakşehir  ,Başakşehir,Istanbul Basaksehir,Süper Lig
+203,Karagumruk,Fatih Karagümrük  ,Karag�mr�k,Fatih KaragÃ¼mrÃ¼k,Süper Lig
+204,Ad. Demirspor,Adana Demirspor  ,Demirspor,Adana Demirspor,Süper Lig
+205,Ankaragucu,Ankaragücü  ,Ankaragucu,Ankaragucu,Süper Lig
+206,Samsunspor,Samsunspor  ,Samsunspor,Samsunspor,Süper Lig
+207,Pendikspor,Pendikspor  ,Pendikspor,Pendikspor,Süper Lig
+208,Konyaspor,Konyaspor  ,Konyaspor,Konyaspor,Süper Lig
+209,Gaziantep,Gaziantep F.K.  ,Gaziantep FK,Gazişehir Gaziantep,Süper Lig
+210,Antalyaspor,Antalyaspor  ,Antalyaspor,Antalyaspor,Süper Lig
+211,Kasimpasa,Kasımpaşa  ,Kasımpaşa,Kasimpasa,Süper Lig
+212,Alanyaspor,Alanyaspor  ,Alanyaspor,Alanyaspor,Süper Lig
+213,Kayserispor,Kayserispor  ,Kayserispor,Kayserispor,Süper Lig
+214,Hatayspor,Hatayspor  ,Hatayspor,Hatayspor,Süper Lig
+215,Rizespor,Rizespor  ,Rizespor,Rizespor,Süper Lig
+216,Sivasspor,Sivasspor  ,Sivasspor,Sivasspor,Süper Lig
+217,Istanbulspor,İstanbulspor  ,Istanbulspor,Ä°stanbulspor,Süper Lig
+218,Giresunspor,Giresunspor  ,,,
+219,Umraniyespor,Ümraniyespor  ,,,
+220,Yeni Malatyaspor,Yeni Malatyaspor  ,,,
+221,Altay,Altay  ,,,
+222,Goztep,Göztepe  ,GÃ¶ztepe,Goztepe,Süper Lig
+223,Leganes,Leganés  ,Leganes,Leganes,La Liga
+224,Dender,,FCV Dender EH,Dender,Jupiler Pro League
+225,AVS,,AVS Futebol SAD,,Primeira Liga
+226,Bodrumspor,,Bodrumspor,BB Bodrumspor,Süper Lig
+227,NAC Breda,,NAC Breda,NAC Breda,Eredivisie
+228,Nacional,,Nacional,,Primeira Liga
+229,Eyupspor,,EyÃ¼pspor,,Süper Lig
+230,Ipswich,Ipswich Town  ,Ipswich,Ipswich,Premier League
+231,Holstein Kiel,Holstein Kiel  ,Holstein Kiel,Holstein Kiel,Bundesliga
+232,St Pauli,St. Pauli  ,St. Pauli,FC St. Pauli,Bundesliga
+233,Como,Como  ,Como,Como,Serie A
+234,Parma,Parma  ,Parma,Parma,Serie A

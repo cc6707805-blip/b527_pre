@@ -1,0 +1,335 @@
+Name,Nation,Overall,Attack,Midfield,Defence,Players,Starting XI average age,Team width,Depth,Width,Players in box,Corners,Free kicks,team_id,Defensive style_Balanced,Defensive style_Press after possession loss,Defensive style_Pressure on heavy touch,Build up play_Balanced,Build up play_Fast build up,Build up play_Long ball,Build up play_Slow build up,Chance creation_Balanced,Chance creation_Direct passing,Chance creation_Forward runs,Chance creation_Possession
+Manchester City  ,England,85,85,87,83,26,27.27,70,80,70,5,2,2,15.0,False,True,False,False,False,False,True,False,False,False,True
+FC Bayern München  ,Germany,85,82,85,84,29,25.73,40,80,80,7,2,2,38.0,False,False,True,False,False,False,True,False,False,False,True
+Real Madrid  ,Spain,85,85,85,84,33,27.82,50,70,50,5,2,2,78.0,True,False,False,True,False,False,False,True,False,False,False
+Liverpool  ,England,84,84,82,84,33,26.09,60,70,70,4,2,2,11.0,False,True,False,True,False,False,False,True,False,False,False
+Paris Saint Germain  ,France,84,86,81,81,26,26.91,60,70,40,7,2,2,91.0,False,True,False,False,False,False,True,False,False,False,True
+Chelsea  ,England,83,83,81,82,33,24.55,60,70,60,4,2,2,4.0,True,False,False,False,False,False,True,False,False,False,True
+Atlético Madrid  ,Spain,83,84,83,82,33,28.0,60,60,50,2,2,2,74.0,False,False,True,True,False,False,False,True,False,False,False
+FC Barcelona  ,Spain,83,83,85,82,33,26.64,60,80,50,6,2,2,65.0,True,False,False,False,False,False,True,False,False,False,True
+Manchester United  ,England,82,80,83,82,33,26.73,40,50,60,3,2,2,2.0,False,False,True,False,False,False,True,False,False,False,True
+Inter  ,Italy,82,84,82,82,27,27.64,50,60,50,3,2,2,39.0,True,False,False,False,True,False,False,False,False,True,False
+Juventus  ,Italy,82,83,81,80,30,27.45,50,40,60,2,2,2,52.0,False,False,True,False,False,True,False,False,True,False,False
+Arsenal  ,England,81,82,84,80,32,24.09,50,60,60,5,2,2,19.0,True,False,False,False,False,False,True,False,False,False,True
+Tottenham Hotspur  ,England,81,84,80,80,28,26.82,60,40,60,3,2,2,10.0,True,False,False,True,False,False,False,True,False,False,False
+Borussia Dortmund  ,Germany,81,82,81,80,32,25.73,50,80,40,5,2,2,27.0,False,True,False,False,True,False,False,False,False,True,False
+RB Leipzig  ,Germany,81,82,79,81,27,25.18,50,70,50,3,2,2,30.0,False,True,False,True,False,False,False,True,False,False,False
+Milan  ,Italy,81,80,81,81,30,26.0,50,60,50,7,2,2,55.0,False,True,False,False,True,False,False,False,False,True,False
+Napoli  ,Italy,80,81,81,80,26,26.18,60,60,60,5,2,2,45.0,True,False,False,False,True,False,False,False,False,True,False
+Roma  ,Italy,80,82,78,82,30,27.27,60,40,60,4,2,2,46.0,True,False,False,False,False,False,True,False,False,False,True
+Sevilla  ,Spain,80,80,81,78,29,28.09,70,70,80,7,2,2,66.0,False,False,True,False,False,False,True,False,False,False,True
+Villarreal  ,Spain,80,82,80,79,23,29.27,60,50,60,4,2,2,67.0,True,False,False,True,False,False,False,True,False,False,False
+Aston Villa  ,England,79,79,78,79,31,26.55,50,50,50,3,2,2,12.0,False,False,True,False,True,False,False,False,False,True,False
+Newcastle United  ,England,79,79,79,80,32,27.09,50,60,50,3,2,2,9.0,False,False,True,True,False,False,False,True,False,False,False
+Bayer 04 Leverkusen  ,Germany,79,80,79,78,30,23.27,60,50,70,3,2,2,36.0,True,False,False,True,False,False,False,True,False,False,False
+Lazio  ,Italy,79,81,81,78,26,27.91,60,60,70,2,2,2,50.0,False,True,False,False,False,False,True,False,False,False,True
+Athletic Club  ,Spain,79,80,79,80,29,26.82,50,50,70,4,2,2,72.0,False,True,False,False,True,False,False,False,False,True,False
+Real Betis  ,Spain,79,82,80,77,33,27.45,60,70,60,6,2,2,69.0,False,True,False,False,False,False,True,False,False,False,True
+Real Sociedad  ,Spain,79,79,80,78,33,25.64,40,50,60,5,2,2,73.0,True,False,False,False,False,False,True,False,False,False,True
+Benfica  ,Portugal,79,81,78,79,25,25.73,50,70,60,3,2,2,146.0,False,True,False,True,False,False,False,True,False,False,False
+West Ham United  ,England,78,78,79,78,32,27.73,40,40,60,3,2,2,20.0,True,False,False,False,True,False,False,False,False,True,False
+Eintracht Frankfurt  ,Germany,78,79,77,76,33,26.82,60,50,60,4,2,2,32.0,False,True,False,False,True,False,False,False,False,True,False
+Fiorentina  ,Italy,78,78,78,77,26,26.73,40,50,60,6,2,2,51.0,True,False,False,False,True,False,False,False,False,True,False
+Atalanta  ,Italy,78,78,78,77,25,25.82,40,70,60,4,2,2,49.0,False,True,False,False,True,False,False,False,False,True,False
+Leicester City  ,England,78,77,80,75,33,23.91,40,50,50,3,2,2,6.0,True,False,False,False,False,False,True,False,False,False,True
+Wolverhampton Wanderers  ,England,78,77,78,77,33,28.82,60,50,60,2,2,2,18.0,True,False,False,False,True,False,False,False,False,True,False
+Olympique de Marseille  ,France,78,79,79,77,32,26.55,60,50,60,3,2,2,98.0,False,True,False,False,True,False,False,False,False,True,False
+Porto  ,Portugal,78,78,79,77,30,27.73,50,60,70,5,2,2,141.0,False,True,False,True,False,False,False,True,False,False,False
+Sporting CP  ,Portugal,78,79,78,78,30,26.64,50,50,60,4,2,2,135.0,False,False,True,False,False,True,False,False,True,False,False
+Nottingham Forest  ,England,77,75,76,78,33,27.09,60,40,70,3,2,2,167.0,True,False,False,False,True,False,False,False,False,True,False
+Brighton & Hove Albion  ,England,77,75,77,77,28,26.55,50,60,50,5,2,2,16.0,False,True,False,True,False,False,False,True,False,False,False
+Borussia Mönchengladbach  ,Germany,77,80,78,76,33,26.09,60,60,60,6,2,2,21.0,True,False,False,False,False,False,True,False,False,False,True
+TSG Hoffenheim  ,Germany,77,76,76,76,33,27.27,60,50,60,7,2,2,37.0,True,False,False,True,False,False,False,True,False,False,False
+Getafe  ,Spain,77,77,79,75,29,27.0,40,70,70,2,2,2,76.0,False,False,True,False,True,False,False,False,False,True,False
+Monaco  ,France,77,80,77,77,28,25.09,50,50,50,3,2,2,79.0,False,False,True,False,False,False,True,False,False,False,True
+Galatasaray  ,Turkey,77,79,77,74,29,27.55,50,60,60,5,2,2,198.0,False,False,True,False,True,False,False,False,False,True,False
+Rennes  ,France,77,77,77,76,28,25.55,50,50,50,2,2,2,82.0,True,False,False,True,False,False,False,True,False,False,False
+Celta de Vigo  ,Spain,77,80,75,78,33,26.18,70,60,50,2,2,2,64.0,False,False,True,True,False,False,False,True,False,False,False
+Espanyol  ,Spain,77,81,77,76,33,28.27,60,50,60,3,2,2,70.0,False,True,False,False,False,True,False,False,True,False,False
+Ajax  ,Netherlands,77,78,78,76,30,25.27,60,80,70,6,2,2,103.0,True,False,False,False,False,False,True,False,False,False,True
+Everton  ,England,76,77,76,76,28,27.09,50,40,50,2,2,2,5.0,True,False,False,False,False,True,False,False,True,False,False
+Crystal Palace  ,England,76,76,76,76,32,25.82,50,40,70,3,2,2,13.0,True,False,False,True,False,False,False,True,False,False,False
+Leeds United  ,England,76,77,77,75,30,24.73,40,60,40,4,2,2,14.0,False,True,False,False,True,False,False,False,False,True,False
+SC Freiburg  ,Germany,76,74,77,77,26,26.91,40,50,60,3,2,2,33.0,True,False,False,False,False,False,True,False,False,False,True
+Lens  ,France,76,76,77,76,29,25.64,50,60,60,5,2,2,97.0,False,False,True,False,False,False,True,False,False,False,True
+LOSC Lille  ,France,76,77,76,75,23,26.27,50,50,70,5,2,2,90.0,False,False,True,False,False,False,True,False,False,False,True
+Olympique Lyonnais  ,France,76,75,76,75,26,24.0,50,50,50,5,2,2,80.0,False,False,True,False,False,False,True,False,False,False,True
+Nice  ,France,76,79,76,76,26,26.09,60,60,70,6,2,2,84.0,False,True,False,False,False,False,True,False,False,False,True
+Sporting Braga  ,Portugal,76,78,77,75,30,26.55,50,50,60,3,2,2,147.0,False,False,True,True,False,False,False,True,False,False,False
+Brentford  ,England,76,76,75,75,32,25.55,50,50,50,3,2,2,1.0,True,False,False,True,False,False,False,True,False,False,False
+Fulham  ,England,76,79,76,75,31,27.91,50,70,60,3,2,2,165.0,False,True,False,True,False,False,False,True,False,False,False
+VfL Wolfsburg  ,Germany,76,75,76,76,27,24.09,70,50,60,5,2,2,26.0,False,True,False,False,False,False,True,False,False,False,True
+Trabzonspor  ,Turkey,76,76,76,74,27,27.55,60,50,60,5,2,2,201.0,True,False,False,False,False,False,True,False,False,False,True
+Valencia  ,Spain,76,78,74,76,33,24.64,60,50,60,3,2,2,59.0,True,False,False,True,False,False,False,True,False,False,False
+Osasuna  ,Spain,76,75,77,76,31,28.45,70,70,60,2,2,2,63.0,True,False,False,False,True,False,False,False,False,True,False
+Rayo Vallecano  ,Spain,76,76,76,76,29,28.73,60,70,60,6,2,2,77.0,True,False,False,False,False,False,True,False,False,False,True
+Girona  ,Spain,76,77,76,75,31,25.36,40,50,50,5,2,2,175.0,True,False,False,False,False,False,True,False,False,False,True
+PSV  ,Netherlands,76,77,77,74,29,26.45,50,70,50,7,2,2,110.0,False,False,True,True,False,False,False,True,False,False,False
+Southampton  ,England,75,76,73,75,31,23.36,50,50,50,3,2,2,17.0,True,False,False,False,False,False,True,False,False,False,True
+FC Union Berlin  ,Germany,75,75,74,75,28,28.09,40,40,70,3,2,2,25.0,False,False,True,False,False,True,False,False,True,False,False
+Udinese  ,Italy,75,77,74,74,27,25.09,40,50,70,4,2,2,44.0,True,False,False,False,False,False,True,False,False,False,True
+Fenerbahçe  ,Turkey,75,77,74,74,27,25.45,60,70,60,3,2,2,199.0,False,True,False,False,False,True,False,False,True,False,False
+Nantes  ,France,75,76,75,73,30,26.45,50,60,70,2,2,2,95.0,False,False,True,True,False,False,False,True,False,False,False
+Beşiktaş  ,Turkey,75,75,75,75,27,28.82,50,70,70,5,2,2,200.0,False,True,False,False,False,False,True,False,False,False,True
+Sassuolo  ,Italy,75,77,75,73,28,25.73,50,60,60,4,2,2,54.0,False,True,False,False,False,False,True,False,False,False,True
+FSV Mainz 05  ,Germany,75,76,75,74,29,26.27,50,60,60,3,2,2,28.0,False,True,False,False,False,True,False,False,True,False,False
+Cádiz  ,Spain,75,76,74,75,33,29.64,40,40,80,4,2,2,60.0,True,False,False,False,False,True,False,False,True,False,False
+Bologna  ,Italy,75,77,74,73,30,26.0,60,60,60,6,2,2,43.0,True,False,False,False,True,False,False,False,False,True,False
+Monza  ,Italy,75,77,75,74,30,26.27,60,50,60,3,2,2,171.0,True,False,False,False,False,False,True,False,False,False,True
+Mallorca  ,Spain,75,75,75,75,31,27.18,50,40,60,2,2,2,61.0,True,False,False,True,False,False,False,True,False,False,False
+Real Valladolid  ,Spain,75,74,75,73,32,26.91,50,50,50,4,2,2,173.0,False,False,True,False,True,False,False,False,False,True,False
+Club Brugge  ,Belgium,75,74,76,72,28,25.45,40,60,60,3,2,2,122.0,False,False,True,True,False,False,False,True,False,False,False
+Feyenoord  ,Netherlands,75,74,76,76,28,23.09,60,60,60,4,2,2,114.0,False,True,False,True,False,False,False,True,False,False,False
+FC Köln  ,Germany,74,71,75,74,33,25.91,40,70,70,4,2,2,29.0,False,True,False,False,False,True,False,False,True,False,False
+VfB Stuttgart  ,Germany,74,73,74,75,33,24.27,50,50,70,3,2,2,24.0,True,False,False,True,False,False,False,True,False,False,False
+Salernitana  ,Italy,74,76,73,71,28,26.64,50,50,70,4,2,2,56.0,False,False,True,False,True,False,False,False,False,True,False
+Torino  ,Italy,74,76,75,73,31,24.73,30,50,60,2,2,2,42.0,True,False,False,False,True,False,False,False,False,True,False
+FC Augsburg  ,Germany,74,73,73,74,33,24.27,60,50,60,3,2,2,22.0,True,False,False,False,False,True,False,False,True,False,False
+Almería  ,Spain,74,75,74,73,29,27.09,40,50,70,3,2,2,174.0,True,False,False,False,False,False,True,False,False,False,True
+Montpellier  ,France,74,75,75,73,29,26.73,50,50,50,3,2,2,88.0,True,False,False,False,True,False,False,False,False,True,False
+Strasbourg  ,France,74,77,74,73,28,28.73,40,70,70,3,2,2,86.0,True,False,False,True,False,False,False,True,False,False,False
+Celtic  ,Scotland,74,74,74,74,27,26.18,60,80,80,7,2,2,161.0,False,True,False,False,False,False,True,False,False,False,True
+AZ Alkmaar  ,Netherlands,74,76,74,73,30,23.91,60,60,60,5,2,2,116.0,False,True,False,False,False,False,True,False,False,False,True
+AFC Bournemouth  ,England,74,75,74,73,29,25.82,60,50,70,4,2,2,166.0,True,False,False,False,False,False,True,False,False,False,True
+Hertha BSC  ,Germany,74,75,75,73,33,25.82,60,50,60,3,2,2,35.0,False,False,True,False,False,True,False,False,True,False,False
+Empoli  ,Italy,74,73,72,73,28,24.0,40,70,50,6,2,2,41.0,False,True,False,False,False,False,True,False,False,False,True
+Elche  ,Spain,74,75,73,73,32,27.73,50,50,50,2,2,2,68.0,True,False,False,False,False,True,False,False,True,False,False
+Burnley  ,England,73,72,74,73,30,24.45,50,60,70,5,2,2,3.0,False,False,True,False,False,False,True,False,False,False,True
+Werder Bremen  ,Germany,73,75,71,74,29,27.45,50,50,60,5,2,2,168.0,False,False,True,True,False,False,False,True,False,False,False
+Levante  ,Spain,73,72,75,71,26,26.0,60,60,70,3,2,2,75.0,True,False,False,True,False,False,False,True,False,False,False
+Rangers  ,Scotland,73,73,73,74,28,28.36,50,70,40,5,2,2,153.0,False,True,False,False,True,False,False,False,False,True,False
+Lecce  ,Italy,73,73,72,73,33,24.09,50,50,70,2,2,2,170.0,False,False,True,False,True,False,False,False,False,True,False
+Stade Brestois 29  ,France,73,73,73,72,26,26.45,60,50,70,4,2,2,93.0,True,False,False,False,False,False,True,False,False,False,True
+Stade de Reims ,France,73,73,73,73,26,24.82,60,40,70,2,2,2,96.0,True,False,False,False,True,False,False,False,False,True,False
+Spezia  ,Italy,73,74,72,72,28,25.82,50,60,60,4,2,2,57.0,False,False,True,False,True,False,False,False,False,True,False
+VfL Bochum 1848  ,Germany,73,73,72,73,29,28.45,50,60,80,2,2,2,31.0,False,True,False,False,False,True,False,False,True,False,False
+Genk  ,Belgium,73,72,74,72,28,24.0,60,60,60,4,2,2,126.0,False,False,True,True,False,False,False,True,False,False,False
+Hellas Verona  ,Italy,73,73,74,73,29,27.91,50,60,60,3,2,2,40.0,False,False,True,False,False,True,False,False,True,False,False
+Las Palmas  ,Spain,73,72,74,73,30,25.91,40,70,60,5,2,2,192.0,False,True,False,False,False,False,True,False,False,False,True
+Lorient  ,France,73,74,72,70,25,24.91,60,50,60,4,2,2,89.0,True,False,False,True,False,False,False,True,False,False,False
+Antwerp  ,Belgium,73,76,71,74,28,24.55,50,50,50,2,2,2,134.0,True,False,False,True,False,False,False,True,False,False,False
+Granada  ,Spain,73,75,73,71,30,27.45,40,50,70,2,2,2,71.0,True,False,False,False,True,False,False,False,False,True,False
+Norwich City  ,England,72,72,71,72,28,25.82,60,50,60,2,2,2,8.0,False,False,True,True,False,False,False,True,False,False,False
+Sheffield United  ,England,72,72,72,72,30,26.09,60,60,50,3,2,2,187.0,True,False,False,False,True,False,False,False,False,True,False
+Watford  ,England,72,73,71,73,30,25.64,50,50,60,3,2,2,7.0,True,False,False,True,False,False,False,True,False,False,False
+Middlesbrough  ,England,72,72,69,72,30,25.09,60,40,70,4,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Toulouse  ,France,72,71,75,72,28,25.27,60,50,60,4,2,2,176.0,True,False,False,False,False,False,True,False,False,False,True
+Schalke 04  ,Germany,72,73,73,72,33,26.45,50,40,60,3,2,2,169.0,True,False,False,False,False,True,False,False,True,False,False
+Troyes  ,France,72,72,73,70,29,25.18,40,50,60,4,2,2,81.0,True,False,False,True,False,False,False,True,False,False,False
+Sampdoria  ,Italy,72,73,71,71,30,25.18,50,50,50,4,2,2,48.0,True,False,False,False,False,True,False,False,True,False,False
+İstanbul Başakşehir  ,Turkey,72,73,72,71,25,28.73,60,60,60,4,2,2,202.0,True,False,False,False,False,False,True,False,False,False,True
+Gent  ,Belgium,72,73,72,72,28,24.73,50,60,60,5,2,2,133.0,False,False,True,False,False,False,True,False,False,False,True
+Deportivo Alavés  ,Spain,72,71,72,71,30,27.45,50,40,60,2,2,2,62.0,True,False,False,False,False,True,False,False,True,False,False
+SD Eibar  ,Spain,72,70,71,72,29,26.73,50,70,60,6,2,2,,False,True,False,False,False,False,True,False,False,False,True
+Anderlecht  ,Belgium,72,72,72,71,28,23.55,60,70,60,5,2,2,123.0,False,False,True,True,False,False,False,True,False,False,False
+Saint-Étienne  ,France,71,66,70,70,30,25.09,40,40,60,3,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Hamburger SV  ,Germany,71,71,72,69,30,25.45,60,70,70,5,2,2,,False,False,True,False,False,False,True,False,False,False,True
+Fortuna Düsseldorf  ,Germany,71,71,71,71,30,26.73,40,36,50,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Auxerre  ,France,71,72,71,71,32,26.09,40,60,60,3,2,2,178.0,True,False,False,True,False,False,False,True,False,False,False
+Cremonese  ,Italy,71,70,71,70,26,26.18,50,50,50,5,2,2,172.0,True,False,False,False,False,True,False,False,True,False,False
+Casa Pia  ,Portugal,71,71,70,70,26,28.18,50,50,50,2,2,2,185.0,True,False,False,False,False,True,False,False,True,False,False
+Gil Vicente  ,Portugal,71,73,70,70,26,26.82,40,50,70,3,2,2,143.0,True,False,False,False,True,False,False,False,False,True,False
+West Bromwich Albion  ,England,71,66,72,71,30,26.18,50,70,60,3,2,2,,False,True,False,False,False,False,True,False,False,False,True
+FC Utrecht  ,Netherlands,71,73,70,71,30,27.18,40,40,60,2,2,2,105.0,True,False,False,True,False,False,False,True,False,False,False
+FC Twente  ,Netherlands,71,71,72,71,26,26.0,50,60,60,3,2,2,113.0,False,True,False,False,False,True,False,False,True,False,False
+Adana Demirspor  ,Turkey,71,73,71,71,28,29.27,50,50,50,4,2,2,204.0,True,False,False,True,False,False,False,True,False,False,False
+Genoa  ,Italy,71,72,71,70,28,26.36,50,60,60,2,2,2,53.0,False,True,False,False,False,False,True,False,False,False,True
+Union Saint-Gilloise  ,Belgium,71,71,73,71,25,24.64,50,50,60,3,2,2,131.0,False,True,False,False,False,True,False,False,True,False,False
+Antalyaspor  ,Turkey,71,71,72,69,29,28.73,60,50,60,3,2,2,210.0,False,False,True,True,False,False,False,True,False,False,False
+Kasımpaşa  ,Turkey,71,71,71,71,30,28.18,40,50,60,3,2,2,211.0,True,False,False,True,False,False,False,True,False,False,False
+Alanyaspor  ,Turkey,71,71,72,68,28,26.09,50,50,60,5,2,2,212.0,True,False,False,False,False,False,True,False,False,False,True
+Angers SCO  ,France,71,71,71,71,31,25.18,40,50,60,3,2,2,92.0,True,False,False,True,False,False,False,True,False,False,False
+Blackburn Rovers  ,England,70,70,70,70,30,24.27,50,60,60,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Coventry City  ,England,70,71,71,69,30,25.82,50,60,60,3,2,2,,False,False,True,False,False,True,False,False,True,False,False
+Preston North End  ,England,70,67,71,70,29,24.73,50,50,60,3,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Fatih Karagümrük  ,Turkey,70,71,71,66,28,25.91,60,50,60,3,2,2,203.0,True,False,False,True,False,False,False,True,False,False,False
+Stoke City  ,England,70,70,70,69,30,25.82,60,40,60,2,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Queens Park Rangers  ,England,70,68,71,70,30,26.73,60,60,60,2,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Clermont  ,France,70,70,72,70,25,28.18,60,60,60,3,2,2,94.0,False,False,True,False,False,False,True,False,False,False,True
+Estoril  ,Portugal,70,70,70,70,29,25.73,50,50,60,3,2,2,144.0,True,False,False,False,True,False,False,False,False,True,False
+Portimonense  ,Portugal,70,68,71,70,30,26.27,50,40,60,2,2,2,148.0,True,False,False,False,False,True,False,False,True,False,False
+Parma  ,Italy,70,67,70,67,28,26.73,40,40,60,4,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Cagliari  ,Italy,70,70,69,68,27,24.82,60,50,60,4,2,2,47.0,True,False,False,False,False,False,True,False,False,False,True
+Hearts  ,Scotland,70,70,70,68,28,26.18,40,36,80,4,2,2,156.0,False,False,True,False,False,False,True,False,False,False,True
+Vitória SC  ,Portugal,70,70,70,69,30,23.73,50,60,70,2,2,2,139.0,True,False,False,True,False,False,False,True,False,False,False
+Millwall  ,England,70,71,71,71,27,25.91,50,40,50,3,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Ajaccio  ,France,70,70,71,70,29,29.55,60,50,60,3,2,2,177.0,True,False,False,False,True,False,False,False,False,True,False
+Boavista  ,Portugal,70,70,70,70,29,27.45,40,50,50,2,2,2,151.0,False,False,True,False,False,True,False,False,True,False,False
+Arouca  ,Portugal,70,70,70,70,27,24.91,40,50,50,2,2,2,136.0,True,False,False,True,False,False,False,True,False,False,False
+Luton Town  ,England,70,70,71,70,28,25.09,50,60,70,3,2,2,188.0,True,False,False,True,False,False,False,True,False,False,False
+Ankaragücü  ,Turkey,70,69,70,70,26,26.64,50,50,60,2,2,2,205.0,True,False,False,True,False,False,False,True,False,False,False
+Hull City  ,England,70,72,70,69,30,24.55,40,50,60,3,2,2,,True,False,False,False,False,False,True,False,False,False,True
+Darmstadt 98  ,Germany,70,67,70,70,28,25.73,50,60,60,2,2,2,189.0,False,False,True,True,False,False,False,True,False,False,False
+Konyaspor  ,Turkey,70,69,72,70,27,28.55,60,50,60,4,2,2,208.0,True,False,False,True,False,False,False,True,False,False,False
+Famalicão  ,Portugal,70,69,71,69,29,23.0,50,50,50,3,2,2,149.0,False,False,True,True,False,False,False,True,False,False,False
+Vizela  ,Portugal,70,69,70,71,27,26.27,50,60,60,2,2,2,145.0,False,False,True,True,False,False,False,True,False,False,False
+Hannover 96  ,Germany,70,70,70,69,29,26.36,40,50,80,5,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Rio Ave  ,Portugal,70,70,69,70,25,27.09,50,50,50,4,2,2,183.0,False,False,True,False,False,False,True,False,False,False,True
+FC Cartagena  ,Spain,70,68,71,69,30,29.18,50,50,50,2,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Real Zaragoza  ,Spain,70,67,69,70,30,27.36,60,50,60,5,2,2,,False,False,True,False,False,False,True,False,False,False,True
+Reading  ,England,69,69,69,68,30,27.36,40,40,50,2,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Tenerife  ,Spain,69,69,68,69,30,27.55,70,60,50,2,2,2,,False,False,True,True,False,False,False,True,False,False,False
+Chaves  ,Portugal,69,69,69,69,27,27.36,60,60,60,7,2,2,184.0,False,False,True,True,False,False,False,True,False,False,False
+Kaiserslautern  ,Germany,69,71,68,68,28,28.09,60,50,60,4,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Karlsruher SC  ,Germany,69,69,69,68,30,27.18,40,50,70,3,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Frosinone  ,Italy,69,68,70,69,28,25.82,60,50,70,3,2,2,191.0,True,False,False,False,True,False,False,False,False,True,False
+Paderborn  ,Germany,69,70,69,66,27,24.36,50,70,60,4,2,2,,False,False,True,False,True,False,False,False,False,True,False
+Palermo  ,Italy,69,68,68,69,28,26.36,50,40,60,4,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Ascoli  ,Italy,69,68,70,67,28,27.0,60,40,50,2,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Bari 1908  ,Italy,69,72,69,69,28,28.45,40,60,40,2,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Holstein Kiel  ,Germany,69,70,68,68,30,27.27,60,40,70,3,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Birmingham City  ,England,69,68,68,70,30,26.36,50,40,80,3,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Burgos  ,Spain,69,69,69,68,28,25.55,40,40,60,3,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Sandhausen  ,Germany,69,68,68,69,30,28.09,50,40,50,2,2,2,,False,False,True,False,False,True,False,False,True,False,False
+Paços de Ferreira  ,Portugal,69,69,69,70,29,27.82,50,50,50,3,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Marítimo  ,Portugal,69,68,69,70,30,27.27,70,40,50,2,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Sunderland  ,England,69,71,69,68,30,22.36,50,50,60,3,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Vitesse  ,Netherlands,69,65,69,70,28,23.27,60,50,60,3,2,2,115.0,True,False,False,True,False,False,False,True,False,False,False
+NEC  ,Netherlands,69,68,72,68,27,25.45,60,50,60,2,2,2,108.0,True,False,False,True,False,False,False,True,False,False,False
+SC Heerenveen  ,Netherlands,69,70,68,69,30,24.0,40,40,60,3,2,2,109.0,True,False,False,False,True,False,False,False,False,True,False
+Fortuna Sittard  ,Netherlands,69,71,67,69,29,26.64,50,50,50,2,2,2,102.0,True,False,False,False,True,False,False,False,False,True,False
+Bristol City  ,England,69,68,70,69,29,25.27,70,40,70,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Heidenheim  ,Germany,69,73,69,70,28,25.64,60,40,60,2,2,2,190.0,True,False,False,False,False,True,False,False,True,False,False
+Mechelen  ,Belgium,69,70,71,67,28,25.0,60,40,60,3,2,2,121.0,True,False,False,True,False,False,False,True,False,False,False
+Pisa  ,Italy,69,69,69,71,25,26.73,60,50,50,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Kayserispor  ,Turkey,69,73,69,67,24,27.82,70,50,60,4,2,2,213.0,False,True,False,False,False,True,False,False,True,False,False
+Sporting Charleroi  ,Belgium,69,69,71,68,27,24.0,40,36,50,3,2,2,127.0,True,False,False,False,True,False,False,False,False,True,False
+Santa Clara  ,Portugal,69,69,69,68,29,23.27,50,50,60,3,2,2,150.0,True,False,False,False,False,True,False,False,True,False,False
+DSC Arminia Bielefeld  ,Germany,69,69,70,70,27,26.55,60,50,60,4,2,2,23.0,True,False,False,False,False,True,False,False,True,False,False
+Swansea City  ,England,69,69,68,69,30,23.0,50,60,50,4,2,2,,True,False,False,False,False,False,True,False,False,False,True
+Nürnberg  ,Germany,69,69,69,69,30,25.0,50,50,50,3,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Sivasspor  ,Turkey,69,69,71,67,29,29.91,60,50,70,2,2,2,216.0,True,False,False,False,False,True,False,False,True,False,False
+Paris  ,France,69,68,70,69,26,28.27,60,50,60,4,2,2,,True,False,False,False,False,False,True,False,False,False,True
+Sporting Gijón  ,Spain,69,69,68,69,30,25.82,40,40,60,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Venezia  ,Italy,69,71,67,68,26,24.09,60,50,60,4,2,2,58.0,False,True,False,False,False,False,True,False,False,False,True
+Como  ,Italy,69,70,69,68,28,25.09,40,50,40,2,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Cercle Brugge  ,Belgium,69,69,69,66,25,21.55,30,50,40,5,2,2,128.0,False,True,False,False,True,False,False,False,False,True,False
+Sochaux  ,France,69,69,69,69,26,25.18,50,50,60,3,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Standard Liège  ,Belgium,69,68,70,70,28,25.18,60,50,50,4,2,2,117.0,False,False,True,False,True,False,False,False,False,True,False
+Real Oviedo  ,Spain,69,72,69,70,30,25.27,50,40,60,2,2,2,,True,False,False,False,False,True,False,False,True,False,False
+OH Leuven  ,Belgium,69,73,70,68,23,25.0,50,40,40,2,2,2,118.0,True,False,False,False,False,True,False,False,True,False,False
+Huesca  ,Spain,69,68,70,68,30,28.27,50,40,60,3,2,2,,True,False,False,False,True,False,False,False,False,True,False
+St. Pauli  ,Germany,69,67,70,69,30,25.36,60,40,60,3,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Leganés  ,Spain,68,67,69,69,28,29.18,50,60,50,2,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Hansa Rostock  ,Germany,68,68,67,68,30,26.82,60,60,60,5,2,2,,False,False,True,False,False,True,False,False,True,False,False
+Ternana  ,Italy,68,70,66,68,25,26.45,40,60,60,2,2,2,,False,True,False,False,False,False,True,False,False,False,True
+Bordeaux  ,France,68,68,68,69,26,23.27,50,50,50,3,2,2,83.0,True,False,False,True,False,False,False,True,False,False,False
+Metz  ,France,68,68,67,69,24,25.64,50,60,50,4,2,2,87.0,True,False,False,False,True,False,False,False,False,True,False
+Wigan Athletic  ,England,68,68,69,67,30,27.27,60,40,60,4,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Huddersfield Town  ,England,68,67,66,68,30,25.82,60,60,60,3,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Benevento  ,Italy,68,68,67,69,28,27.55,40,50,60,3,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Zulte-Waregem  ,Belgium,68,70,68,66,28,25.45,50,50,60,2,2,2,132.0,True,False,False,True,False,False,False,True,False,False,False
+Hatayspor  ,Turkey,68,70,68,67,20,29.18,50,50,50,3,2,2,214.0,True,False,False,False,True,False,False,False,False,True,False
+SpVgg Greuther Fürth  ,Germany,68,67,69,68,30,24.0,60,80,50,5,2,2,,False,False,True,True,False,False,False,True,False,False,False
+Sint-Truiden  ,Belgium,68,68,68,66,24,27.27,40,40,50,3,2,2,124.0,True,False,False,False,True,False,False,False,False,True,False
+Westerlo  ,Belgium,68,65,68,68,27,26.0,40,40,50,2,2,2,182.0,True,False,False,False,False,False,True,False,False,False,True
+Cardiff City  ,England,68,66,69,68,30,25.27,50,40,60,4,2,2,,True,False,False,False,True,False,False,False,False,True,False
+KV Oostende  ,Belgium,68,68,68,66,28,24.27,50,60,60,3,2,2,120.0,False,True,False,False,False,True,False,False,True,False,False
+Reggina  ,Italy,68,69,68,68,27,27.91,60,40,60,3,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Caen  ,France,68,70,68,68,29,26.55,40,50,60,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Kortrijk  ,Belgium,68,66,68,65,28,25.18,50,40,50,2,2,2,119.0,True,False,False,True,False,False,False,True,False,False,False
+Magdeburg  ,Germany,68,67,67,67,30,25.27,60,70,70,7,2,2,,True,False,False,False,False,False,True,False,False,False,True
+Rotherham United  ,England,67,68,67,67,29,26.09,40,50,60,2,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Jahn Regensburg  ,Germany,67,69,68,67,30,24.82,60,60,50,4,2,2,,False,True,False,False,True,False,False,False,False,True,False
+Sparta Rotterdam  ,Netherlands,67,68,69,66,30,24.55,40,50,50,4,2,2,111.0,True,False,False,False,True,False,False,False,False,True,False
+Cosenza  ,Italy,67,61,67,67,28,25.73,50,50,60,4,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Albacete  ,Spain,67,67,68,67,26,25.45,50,40,50,3,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Hibernian  ,Scotland,67,69,65,65,26,26.18,50,60,60,3,2,2,162.0,True,False,False,False,True,False,False,False,False,True,False
+Südtirol  ,Italy,67,68,67,66,28,27.64,50,40,50,3,2,2,,True,False,False,False,False,True,False,False,True,False,False
+FC Groningen  ,Netherlands,67,69,67,66,30,22.64,60,50,50,3,2,2,112.0,True,False,False,False,True,False,False,False,False,True,False
+Ümraniyespor  ,Turkey,67,69,66,67,25,28.09,50,50,50,2,2,2,219.0,True,False,False,False,False,True,False,False,True,False,False
+Blackpool  ,England,67,69,67,67,30,25.55,50,50,60,2,2,2,,False,False,True,False,False,True,False,False,True,False,False
+SC Cambuur  ,Netherlands,67,67,67,65,30,26.09,50,50,60,3,2,2,104.0,True,False,False,True,False,False,False,True,False,False,False
+SPAL  ,Italy,67,68,64,65,28,26.45,50,50,50,6,2,2,,True,False,False,False,False,False,True,False,False,False,True
+Eintracht Braunschweig  ,Germany,67,67,68,67,29,26.82,50,36,70,2,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Perugia  ,Italy,67,66,67,66,28,28.09,40,40,50,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Racing Santander  ,Spain,67,66,67,68,30,25.82,40,40,50,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Le Havre  ,France,67,66,65,69,30,24.73,60,40,60,2,2,2,193.0,True,False,False,True,False,False,False,True,False,False,False
+Modena  ,Italy,67,69,67,65,27,27.64,60,50,60,2,2,2,,True,False,False,False,False,False,True,False,False,False,True
+AS Eupen  ,Belgium,67,70,67,64,28,23.45,50,40,60,2,2,2,130.0,True,False,False,True,False,False,False,True,False,False,False
+Nîmes  ,France,67,68,65,65,26,25.73,50,50,60,3,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Ponferradina  ,Spain,67,66,67,67,26,26.82,50,50,60,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Dijon  ,France,67,69,65,66,30,27.64,40,40,40,3,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Mirandés  ,Spain,67,71,68,64,28,23.64,50,40,60,3,2,2,,False,True,False,True,False,False,False,True,False,False,False
+Grenoble Foot 38  ,France,66,65,65,67,27,26.18,50,50,60,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+FC Emmen  ,Netherlands,66,66,65,66,30,26.82,50,40,50,3,2,2,180.0,True,False,False,True,False,False,False,True,False,False,False
+Laval  ,France,66,65,67,65,30,30.09,50,40,60,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Amiens SC  ,France,66,67,66,65,26,24.91,70,36,60,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Go Ahead Eagles  ,Netherlands,66,65,66,67,29,22.91,40,40,50,3,2,2,99.0,True,False,False,False,True,False,False,False,False,True,False
+Villarreal II  ,Spain,66,68,66,66,29,21.91,50,50,60,4,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Málaga  ,Spain,66,68,67,66,30,28.27,40,50,50,5,2,2,,True,False,False,True,False,False,False,True,False,False,False
+UD Ibiza  ,Spain,66,67,65,66,25,26.36,50,40,60,2,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Guingamp  ,France,66,67,66,66,27,25.55,50,60,60,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Aberdeen  ,Scotland,66,67,66,66,26,25.55,60,50,70,3,2,2,157.0,True,False,False,True,False,False,False,True,False,False,False
+RKC Waalwijk  ,Netherlands,66,68,66,66,28,27.09,50,40,50,3,2,2,100.0,True,False,False,True,False,False,False,True,False,False,False
+Valenciennes  ,France,66,68,66,67,30,24.82,40,50,60,3,2,2,,True,False,False,True,False,False,False,True,False,False,False
+FC Andorra  ,Spain,66,68,66,65,26,24.27,60,40,50,2,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Excelsior  ,Netherlands,66,65,65,65,30,22.55,40,40,40,2,2,2,179.0,True,False,False,False,False,True,False,False,True,False,False
+Gaziantep F.K.  ,Turkey,66,69,67,68,20,26.45,50,40,60,2,2,2,209.0,True,False,False,False,True,False,False,False,False,True,False
+Brescia  ,Italy,66,65,67,67,28,24.18,60,50,60,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Lugo  ,Spain,66,66,66,66,30,27.55,40,50,70,2,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Giresunspor  ,Turkey,66,68,67,66,22,26.27,40,50,60,4,2,2,218.0,True,False,False,False,True,False,False,False,False,True,False
+Niort  ,France,65,62,65,65,30,25.18,50,50,50,2,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Annecy  ,France,65,66,66,63,28,25.64,50,50,50,2,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Rodez  ,France,65,65,66,64,28,24.64,40,50,70,2,2,2,,True,False,False,False,False,True,False,False,True,False,False
+RFC Seraing  ,Belgium,65,66,65,64,28,24.09,50,40,50,2,2,2,129.0,True,False,False,False,False,True,False,False,True,False,False
+Bastia  ,France,65,64,65,64,25,25.36,50,50,60,2,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Cittadella  ,Italy,65,65,65,64,28,27.36,60,50,60,3,2,2,,True,False,False,False,False,True,False,False,True,False,False
+FC Volendam  ,Netherlands,65,68,65,64,30,23.64,50,50,50,2,2,2,181.0,True,False,False,True,False,False,False,True,False,False,False
+Quevilly Rouen  ,France,65,66,65,65,27,26.27,40,40,60,2,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Dundee United  ,Scotland,65,65,66,64,23,27.55,50,40,50,3,2,2,159.0,True,False,False,True,False,False,False,True,False,False,False
+İstanbulspor  ,Turkey,65,66,64,65,30,25.18,50,50,50,3,2,2,217.0,True,False,False,False,True,False,False,False,False,True,False
+Pau  ,France,65,65,66,66,29,26.0,60,50,60,4,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Kilmarnock  ,Scotland,64,64,62,63,28,25.55,40,50,60,3,2,2,186.0,True,False,False,True,False,False,False,True,False,False,False
+Motherwell  ,Scotland,64,65,64,63,27,25.91,50,40,50,2,2,2,158.0,True,False,False,False,True,False,False,False,False,True,False
+Livingston  ,Scotland,64,64,64,64,25,25.0,50,40,60,2,2,2,163.0,True,False,False,False,False,True,False,False,True,False,False
+Ross County  ,Scotland,64,65,63,62,24,25.45,40,36,50,3,2,2,155.0,True,False,False,False,False,True,False,False,True,False,False
+St. Johnstone  ,Scotland,64,63,64,64,28,26.36,50,50,60,2,2,2,164.0,False,False,True,False,True,False,False,False,False,True,False
+St. Mirren  ,Scotland,64,65,65,64,21,26.82,50,50,60,3,2,2,160.0,True,False,False,False,False,True,False,False,True,False,False
+SC Cambuur  ,Netherlands,67,67,67,65,30,26.09,50,50,60,3,2,2,104.0,True,False,False,True,False,False,False,True,False,False,False
+SPAL  ,Italy,67,68,64,65,28,26.45,50,50,50,6,2,2,,True,False,False,False,False,False,True,False,False,False,True
+Eintracht Braunschweig  ,Germany,67,67,68,67,29,26.82,50,36,70,2,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Perugia  ,Italy,67,66,67,66,28,28.09,40,40,50,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Racing Santander  ,Spain,67,66,67,68,30,25.82,40,40,50,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Le Havre  ,France,67,66,65,69,30,24.73,60,40,60,2,2,2,193.0,True,False,False,True,False,False,False,True,False,False,False
+Modena  ,Italy,67,69,67,65,27,27.64,60,50,60,2,2,2,,True,False,False,False,False,False,True,False,False,False,True
+AS Eupen  ,Belgium,67,70,67,64,28,23.45,50,40,60,2,2,2,130.0,True,False,False,True,False,False,False,True,False,False,False
+Nîmes  ,France,67,68,65,65,26,25.73,50,50,60,3,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Ponferradina  ,Spain,67,66,67,67,26,26.82,50,50,60,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Dijon  ,France,67,69,65,66,30,27.64,40,40,40,3,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Mirandés  ,Spain,67,71,68,64,28,23.64,50,40,60,3,2,2,,False,True,False,True,False,False,False,True,False,False,False
+Grenoble Foot 38  ,France,66,65,65,67,27,26.18,50,50,60,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+FC Emmen  ,Netherlands,66,66,65,66,30,26.82,50,40,50,3,2,2,180.0,True,False,False,True,False,False,False,True,False,False,False
+Laval  ,France,66,65,67,65,30,30.09,50,40,60,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Amiens SC  ,France,66,67,66,65,26,24.91,70,36,60,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Go Ahead Eagles  ,Netherlands,66,65,66,67,29,22.91,40,40,50,3,2,2,99.0,True,False,False,False,True,False,False,False,False,True,False
+Villarreal II  ,Spain,66,68,66,66,29,21.91,50,50,60,4,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Málaga  ,Spain,66,68,67,66,30,28.27,40,50,50,5,2,2,,True,False,False,True,False,False,False,True,False,False,False
+UD Ibiza  ,Spain,66,67,65,66,25,26.36,50,40,60,2,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Guingamp  ,France,66,67,66,66,27,25.55,50,60,60,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Aberdeen  ,Scotland,66,67,66,66,26,25.55,60,50,70,3,2,2,157.0,True,False,False,True,False,False,False,True,False,False,False
+RKC Waalwijk  ,Netherlands,66,68,66,66,28,27.09,50,40,50,3,2,2,100.0,True,False,False,True,False,False,False,True,False,False,False
+Valenciennes  ,France,66,68,66,67,30,24.82,40,50,60,3,2,2,,True,False,False,True,False,False,False,True,False,False,False
+FC Andorra  ,Spain,66,68,66,65,26,24.27,60,40,50,2,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Excelsior  ,Netherlands,66,65,65,65,30,22.55,40,40,40,2,2,2,179.0,True,False,False,False,False,True,False,False,True,False,False
+Gaziantep F.K.  ,Turkey,66,69,67,68,20,26.45,50,40,60,2,2,2,209.0,True,False,False,False,True,False,False,False,False,True,False
+Brescia  ,Italy,66,65,67,67,28,24.18,60,50,60,2,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Lugo  ,Spain,66,66,66,66,30,27.55,40,50,70,2,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Giresunspor  ,Turkey,66,68,67,66,22,26.27,40,50,60,4,2,2,218.0,True,False,False,False,True,False,False,False,False,True,False
+Niort  ,France,65,62,65,65,30,25.18,50,50,50,2,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Annecy  ,France,65,66,66,63,28,25.64,50,50,50,2,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Rodez  ,France,65,65,66,64,28,24.64,40,50,70,2,2,2,,True,False,False,False,False,True,False,False,True,False,False
+RFC Seraing  ,Belgium,65,66,65,64,28,24.09,50,40,50,2,2,2,129.0,True,False,False,False,False,True,False,False,True,False,False
+Bastia  ,France,65,64,65,64,25,25.36,50,50,60,2,2,2,,True,False,False,True,False,False,False,True,False,False,False
+Cittadella  ,Italy,65,65,65,64,28,27.36,60,50,60,3,2,2,,True,False,False,False,False,True,False,False,True,False,False
+FC Volendam  ,Netherlands,65,68,65,64,30,23.64,50,50,50,2,2,2,181.0,True,False,False,True,False,False,False,True,False,False,False
+Quevilly Rouen  ,France,65,66,65,65,27,26.27,40,40,60,2,2,2,,True,False,False,False,False,True,False,False,True,False,False
+Dundee United  ,Scotland,65,65,66,64,23,27.55,50,40,50,3,2,2,159.0,True,False,False,True,False,False,False,True,False,False,False
+İstanbulspor  ,Turkey,65,66,64,65,30,25.18,50,50,50,3,2,2,217.0,True,False,False,False,True,False,False,False,False,True,False
+Pau  ,France,65,65,66,66,29,26.0,60,50,60,4,2,2,,True,False,False,False,True,False,False,False,False,True,False
+Kilmarnock  ,Scotland,64,64,62,63,28,25.55,40,50,60,3,2,2,186.0,True,False,False,True,False,False,False,True,False,False,False
+Motherwell  ,Scotland,64,65,64,63,27,25.91,50,40,50,2,2,2,158.0,True,False,False,False,True,False,False,False,False,True,False
+Livingston  ,Scotland,64,64,64,64,25,25.0,50,40,60,2,2,2,163.0,True,False,False,False,False,True,False,False,True,False,False
+Ross County  ,Scotland,64,65,63,62,24,25.45,40,36,50,3,2,2,155.0,True,False,False,False,False,True,False,False,True,False,False
+St. Johnstone  ,Scotland,64,63,64,64,28,26.36,50,50,60,2,2,2,164.0,False,False,True,False,True,False,False,False,False,True,False
+St. Mirren  ,Scotland,64,65,65,64,21,26.82,50,50,60,3,2,2,160.0,True,False,False,False,False,True,False,False,True,False,False
